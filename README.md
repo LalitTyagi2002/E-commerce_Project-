@@ -59,7 +59,8 @@ Built in Power BI on the same data:
 - Orders by status: delivered, shipped, returned (donut chart)
 - Orders per month (line chart)
 
-## Tools
+## Tools & Methodology 
+I used AI as a learning assistant to understand SQL concepts, debug errors, and improve my analysis. It helped me learn and solve problems, while I worked on the SQL queries and final Power BI dashboard myself
 
 MySQL · Power BI (DAX)
 
