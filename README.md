@@ -3,9 +3,9 @@
 Seven real-world business questions, answered with MySQL and summarised in a Power BI dashboard.
 
 ![Dashboard](/Dashboard/Dashboard_1.jpeg)
-![Dashboard](/Dashboard/Dashboard_2.jpeg)
+![Dashboard](/Dashboard/Dashboard _2.jpeg)
 ![Dashboard](/Dashboard/Dashboard_3.jpeg)
-![Dashboard](/Dashboard/Dashboard_4.jpeg)
+![Dashboard](/Dashboard/Dashboard _4.jpeg)
 
 ## About
 
